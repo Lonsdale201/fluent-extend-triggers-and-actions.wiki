@@ -1,0 +1,1 @@
+You can navigate between the available feature descriptions on the right. As the plugin develops, instructions on how to use it will be added.
